@@ -43,7 +43,7 @@ AC_CHECK_LIB([pthread], [pthread_create],
     [AC_MSG_ERROR([required pthread library was not found])])
 
 AC_CHECK_LIB([ncurses], [initscr],
-    [CURSES_LIBS="-lncurses"],
+    [CURSES_LIBS="-lncurses -ltinfo"],
     [AC_CHECK_LIB([curses], [initscr],
         [CURSES_LIBS="-lcurses"],
         [AC_MSG_ERROR([required curses/ncurses library was not found])])])
